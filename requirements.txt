@@ -1,0 +1,10 @@
+faster-whisper
+sounddevice
+numpy
+keyboard
+requests
+# opcionalmente, para la fase 2:
+# groq
+# pystray
+# Pillow
+# pyinstaller
